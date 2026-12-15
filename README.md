@@ -36,4 +36,4 @@ The playable build is one self-contained HTML file. Canvas 2D draws the scenery 
 
 Both options are nonexclusive. For a custom title, colors, logo, links or level design, please include the changes you want in your inquiry. Final terms and any custom work are agreed separately.
 
-[Try a level and request a license](https://skimfin.malyisgreat.chatgpt.site/#license) or [email Joseph](mailto:j6236960@gmail.com?subject=Skimfin%20license%20request) with your public site and intended use. Keep contact and payment details out of public issues. Playing this demo grants no redistribution rights.
+[Play the full game](https://malyisgreat.github.io/skimfin/) or [email Joseph](mailto:j6236960@gmail.com?subject=Skimfin%20license%20request) with your public site and intended use. Keep contact and payment details out of public issues. Playing this demo grants no redistribution rights.
