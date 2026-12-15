@@ -29,4 +29,11 @@ The playable build is one self-contained HTML file. Canvas 2D draws the scenery 
 
 ## Publisher inquiries
 
-A nonexclusive license for a single web portal, with the editable JavaScript, level definitions and test files, starts at **US$295**. A version with a custom color theme and title starts at **US$550**. Final terms by agreement. For an inquiry, [open an issue](https://github.com/MalyisGreat/skimfin/issues/new?title=Skimfin%20licensing) with your public site and intended use. Keep contact and payment details out of public issues. No redistribution license is granted by playing this demo.
+| One-time price | What you get |
+| --- | --- |
+| **US$79** | The self-contained game ready to host on one website, including an ad-supported portal |
+| **US$149** | The same one-site license plus editable JavaScript, level definitions, build notes and browser tests |
+
+Both options are nonexclusive. For a custom title, colors, logo, links or level design, please include the changes you want in your inquiry. Final terms and any custom work are agreed separately.
+
+[Open a licensing inquiry](https://github.com/MalyisGreat/skimfin/issues/new?title=Skimfin%20licensing) with your public site and intended use. Keep contact and payment details out of public issues. Playing this demo grants no redistribution rights.
